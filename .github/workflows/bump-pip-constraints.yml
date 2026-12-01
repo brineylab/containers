@@ -21,7 +21,7 @@ jobs:
               with:
                 fetch-depth: 1
             - name: set up uv
-              uses: astral-sh/setup-uv@v10.3.3
+              uses: astral-sh/setup-uv@v10.4.0
             - name: re-resolve with upgrades
               run: |
                 cp requirements/constraints.txt "$RUNNER_TEMP/old.txt"
